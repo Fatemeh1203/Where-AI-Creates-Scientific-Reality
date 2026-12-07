@@ -1,6 +1,6 @@
 {
   "generated_by": "Optical Fiber Sensors Daily Research Monitor",
-  "count": 148,
+  "count": 149,
   "papers": [
     {
       "id": "arXiv:2606.26306",
@@ -6783,6 +6783,52 @@
       "rating_reason_en": "Heuristic rating from metadata (recency, venue, review/citation signals); pending full review.",
       "rating_reason_fa": "امتیاز اکتشافی بر پایه‌ی فراداده (تازگی، اعتبار منبع، نشانه‌های مروری/استناد)؛ در انتظار بازبینی کامل.",
       "date_added": "2026-12-04"
+    },
+    {
+      "id": "arXiv:2612.07646v1",
+      "title_en": "Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration",
+      "title_fa": "Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration",
+      "authors": "Samuel Shi Jie Then, Li Shen, Feng Zhang, Hirotaka Shinozaki",
+      "affiliation": "",
+      "country": "",
+      "journal": "arXiv (preprint)",
+      "publisher": "arXiv",
+      "doi": "10.48550/arXiv.2612.07646",
+      "link": "http://arxiv.org/abs/2612.07646v1",
+      "scholar": "https://scholar.google.com/scholar?q=Where+Displacement+Evidence+Survives%3A+Photon-Limited+Alignment+in+Few-Bit+Quanta+Video+Restoration",
+      "open_access": "Yes (preprint)",
+      "citations": null,
+      "impact_factor": null,
+      "quartile": null,
+      "keywords": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "research_area": "Photonic / Silicon-Photonics Sensors",
+      "published": "2026-12-04",
+      "is_preprint": true,
+      "is_review": false,
+      "abstract": "Single-photon sensors enable low-light video sensing without conventional read-noise accumulation, but reconstructing quanta video requires temporal alignment from measurements with uneven displacement evidence. Under an accumulated-Bernoulli measurement model, we derive a Cramér-Rao bound on normal displacement variance and use its squared-SNR form to define an alignment detectability diagnostic. We connect this analysis to learned restoration: in photon-starved simulations with seven sub-exposures and 3.25 photons per pixel per frame, reconstruction-trained deformable offsets track alignment detectability (Spearman rho = 0.48, versus 0.00 for a spatially shuffled control). Contrast and displacement together account for most of this tracking, with the bound's photon term further concentrating offsets in the highest-detectability regions. We also formulate a heuristic variance-coherence model motivating intermediate-scale alignment. Empirically, intermediate feature-map resolutions (4-8x downsampling) show the strongest offset concentration in high-detectability regions. With a single deformable stage at 8x downsampling, our compact restorer achieves 37.14 dB on I2-2000FPS and 36.89 dB zero-shot on X4K1000FPS, using 30x fewer parameters and 248x fewer FLOPs than protocol-matched QUIVER. Flow-guided variants show no consistent improvement over the best direct aligner despite higher FLOPs. Finally, adding an RGGB filter to SPAD reduces achromatic PSNR by 1.76 dB at matched exposure. To preserve structural detail for color sensing, pairing a broadband SPAD with a full-flux CMOS color guide in simulation improves PSNR, SSIM, and LPIPS over RGGB-SPAD (34.33 vs. 33.72 dB, 0.911 vs. 0.868, and 0.190 vs. 0.244).",
+      "rating": 3,
+      "summary_en": "Single-photon sensors enable low-light video sensing without conventional read-noise accumulation, but reconstructing quanta video requires temporal alignment from measurements with uneven displacement evidence. Under an accumulated-Bernoulli measurement model, we derive a Cramér-Rao bound on normal displacement variance and use its squared-SNR form to define an alignment detectability diagnostic. We connect this analysis to learned restoration: in photon-starved simulations with seven sub-exposures and 3.25 photons per pixel per frame, reconstruction-trained deformable offsets track alignment detectability (Spearman rho = 0.48, versus 0.00 for a spatially shuffled control). Contrast and displacement together account for most of this tracking, with the bound's photon term further concentrating offsets in the highest-detectability regions. We also formulate a heuristic variance-coherence model motivating intermediate-scale alignment. Empirically, intermediate feature-map resolutions (4-8x downsampling) show the strongest offset concentration in high-detectability regions. With a single deformable stage at 8x downsampling, our compact restorer achieves 37.14 dB on I2-2000FPS and 36.89 dB zero-shot on X4K1000FPS, using 30x fewer parameters and 248x fewer FLOPs than protocol-matched QUIVER. Flow-guided variants show no consistent improvement over the best direct aligner despite higher FLOPs. Finally, adding an RGGB filter to SPAD reduces achromatic PSNR by 1.76 dB at matched exposure. To preserve structural detail for color sensing, pairing a broadband SPAD with a full-flux CMOS color guide in simulation improves PSNR, SSIM, and LPIPS over RGGB-SPAD (34.33 vs. 33.72 dB, 0.911 vs. 0.868, and 0.190 vs. 0.244).",
+      "summary_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "problem_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "problem_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "innovation_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "innovation_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "method_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "method_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "results_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "results_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "limitations_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "limitations_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "applications_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "applications_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "recommendation_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "recommendation_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "rating_reason_en": "Heuristic rating from metadata (recency, venue, review/citation signals); pending full review.",
+      "rating_reason_fa": "امتیاز اکتشافی بر پایه‌ی فراداده (تازگی، اعتبار منبع، نشانه‌های مروری/استناد)؛ در انتظار بازبینی کامل.",
+      "date_added": "2026-12-07"
     }
   ]
 }
