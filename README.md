@@ -94,9 +94,9 @@ sensing. See [`docs/RESEARCH_MONITOR.md`](docs/RESEARCH_MONITOR.md) for the desi
 
 | Metric | Value |
 |---|---|
-| 🕒 Last update | **2026-12-15** |
-| 📚 Total papers tracked | **150** |
-| 🗓️ Papers this week | **1** |
+| 🕒 Last update | **2026-12-16** |
+| 📚 Total papers tracked | **152** |
+| 🗓️ Papers this week | **3** |
 | 📰 Distinct journals/venues | **2** |
 
 **🔥 Hot topics**
@@ -105,14 +105,14 @@ sensing. See [`docs/RESEARCH_MONITOR.md`](docs/RESEARCH_MONITOR.md) for the desi
 |---|---|
 | Distributed Acoustic Sensing (DAS) | 37 |
 | Distributed Fiber Optic Sensing (DFOS) | 29 |
-| Fiber Bragg Grating (FBG) | 27 |
-| Photonic / Silicon-Photonics Sensors | 22 |
+| Fiber Bragg Grating (FBG) | 28 |
+| Photonic / Silicon-Photonics Sensors | 23 |
 | Optical Fiber Sensors | 17 |
 | Quantum Fiber Sensors | 6 |
 
 📈 Chart: [`Figures/papers_by_area.svg`](Figures/papers_by_area.svg) ·
 🗂️ Database: [`Database/papers.csv`](Database/papers.csv) ·
-📄 Latest report: [`Reports/2026-12-15.md`](Reports/2026-12-15.md)
+📄 Latest report: [`Reports/2026-12-16.md`](Reports/2026-12-16.md)
 
 <!-- FIBER-MONITOR:END -->
 
