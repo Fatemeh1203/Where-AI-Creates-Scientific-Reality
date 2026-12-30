@@ -1,6 +1,6 @@
 {
   "generated_by": "Optical Fiber Sensors Daily Research Monitor",
-  "count": 154,
+  "count": 155,
   "papers": [
     {
       "id": "arXiv:2606.26306",
@@ -7059,6 +7059,52 @@
       "rating_reason_en": "Heuristic rating from metadata (recency, venue, review/citation signals); pending full review.",
       "rating_reason_fa": "امتیاز اکتشافی بر پایه‌ی فراداده (تازگی، اعتبار منبع، نشانه‌های مروری/استناد)؛ در انتظار بازبینی کامل.",
       "date_added": "2026-12-23"
+    },
+    {
+      "id": "arXiv:2612.46518v1",
+      "title_en": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
+      "title_fa": "Axis-aware spatiotemporal foundation modeling for distributed acoustic sensing",
+      "authors": "Jintao Li, Weichang Li",
+      "affiliation": "",
+      "country": "",
+      "journal": "arXiv (preprint)",
+      "publisher": "arXiv",
+      "doi": "10.48550/arXiv.2612.46518",
+      "link": "http://arxiv.org/abs/2612.46518v1",
+      "scholar": "https://scholar.google.com/scholar?q=Axis-aware+spatiotemporal+foundation+modeling+for+distributed+acoustic+sensing",
+      "open_access": "Yes (preprint)",
+      "citations": null,
+      "impact_factor": null,
+      "quartile": null,
+      "keywords": [
+        "physics.geo-ph",
+        "cs.LG"
+      ],
+      "research_area": "Distributed Acoustic Sensing (DAS)",
+      "published": "2026-12-29",
+      "is_preprint": true,
+      "is_review": false,
+      "abstract": "Distributed acoustic sensing (DAS) enables dense, continuous observations across natural and engineered environments. A common approach treats DAS records as generic images, overlooking the distinct but coupled physical roles of time and distance. Here we introduce DASFM, an axis-aware spatiotemporal foundation model that learns these relationships separately while allowing them to interact. In a controlled active-source experiment on one submarine cable, recorded under five acquisition settings with two instruments, all settings contributed unlabeled records to pretraining, and a detector trained with labels from only one transferred to the others with F1 gains over a conventional detector of up to 31.7 percentage points, including 23.4 points across instruments. The same pretrained encoder also improves whale-call segmentation, cross-year microseismic classification and signal denoising, with the latter two tasks using data excluded from pretraining.",
+      "rating": 4,
+      "summary_en": "Distributed acoustic sensing (DAS) enables dense, continuous observations across natural and engineered environments. A common approach treats DAS records as generic images, overlooking the distinct but coupled physical roles of time and distance. Here we introduce DASFM, an axis-aware spatiotemporal foundation model that learns these relationships separately while allowing them to interact. In a controlled active-source experiment on one submarine cable, recorded under five acquisition settings with two instruments, all settings contributed unlabeled records to pretraining, and a detector trained with labels from only one transferred to the others with F1 gains over a conventional detector of up to 31.7 percentage points, including 23.4 points across instruments. The same pretrained encoder also improves whale-call segmentation, cross-year microseismic classification and signal denoising, with the latter two tasks using data excluded from pretraining.",
+      "summary_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "problem_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "problem_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "innovation_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "innovation_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "method_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "method_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "results_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "results_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "limitations_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "limitations_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "applications_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "applications_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "recommendation_en": "Auto-added from the source record; see the summary/abstract above. A fuller bilingual analysis is added when the analyst pass runs.",
+      "recommendation_fa": "به‌صورت خودکار از رکورد منبع افزوده شده؛ خلاصه/چکیده‌ی بالا را ببینید. تحلیل کامل دوزبانه در مرحله‌ی تحلیل‌گر افزوده می‌شود.",
+      "rating_reason_en": "Heuristic rating from metadata (recency, venue, review/citation signals); pending full review.",
+      "rating_reason_fa": "امتیاز اکتشافی بر پایه‌ی فراداده (تازگی، اعتبار منبع، نشانه‌های مروری/استناد)؛ در انتظار بازبینی کامل.",
+      "date_added": "2026-12-30"
     }
   ]
 }
